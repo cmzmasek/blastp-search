@@ -1,0 +1,6 @@
+__pycache__/                                                                                                                                                  
+*.pyc
+blastp_results/                                                                                                                                               
+*.xml                                                     
+*.fasta
+!*.fasta
